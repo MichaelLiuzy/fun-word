@@ -1,0 +1,14 @@
+{
+  "name": "fun-word",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx wrangler dev",
+    "test": "node --test tests/*.test.js",
+    "words": "python3 scripts/build_words.py"
+  },
+  "devDependencies": {
+    "an-array-of-english-words": "^2.0.0",
+    "wordlist-english": "^1.2.1"
+  }
+}

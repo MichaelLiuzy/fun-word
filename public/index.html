@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Fun Word</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Guess the hidden word. 5, 6 or 7 letters.">
+  <meta name="theme-color" content="#f4f6f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161a15" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Fun Word">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <button id="open-help" class="icon" aria-label="How to play">?</button>
+    <div id="lengths" role="group" aria-label="Word length">
+      <button data-length="5">5</button>
+      <button data-length="6">6</button>
+      <button data-length="7">7</button>
+    </div>
+    <button id="open-stats" class="icon" aria-label="Your stats">
+      <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M4 17v-6M10 17V3M16 17V8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <h1 class="hidden">Fun Word</h1>
+    <div id="board-area"><div id="board"></div></div>
+    <p id="toast" aria-live="assertive"></p>
+    <p id="spoken" class="hidden" aria-live="polite"></p>
+  </main>
+
+  <div id="again-bar" hidden>
+    <button id="again" class="main">New word</button>
+    <button id="show-result">Result</button>
+  </div>
+  <div id="keyboard" role="group" aria-label="Keyboard"></div>
+
+  <dialog id="result" aria-labelledby="result-title">
+    <h2 id="result-title"></h2>
+    <p id="result-label">The word was</p>
+    <p id="result-word"></p>
+    <p id="result-link"><a id="meaning" target="_blank" rel="noopener">Look up the meaning</a> <span>(needs internet)</span></p>
+    <button id="result-again" class="main">New word</button>
+    <button class="close">Close</button>
+  </dialog>
+
+  <dialog id="stats" aria-labelledby="stats-title">
+    <h2 id="stats-title"></h2>
+    <dl id="numbers"></dl>
+    <h3>Tries to win</h3>
+    <ol id="spread"></ol>
+    <button class="close main">Close</button>
+  </dialog>
+
+  <dialog id="help" aria-labelledby="help-title">
+    <h2 id="help-title">How to play</h2>
+    <p>Guess the hidden word. You get 6 tries for 5 and 6 letters, and 7 tries for 7 letters.</p>
+    <ul id="legend">
+      <li><span class="tile hit">A</span> Right letter, right place</li>
+      <li><span class="tile near">B</span> In the word, wrong place</li>
+      <li><span class="tile miss">C</span> Not in the word</li>
+    </ul>
+    <p>A letter can appear more than once. Each length keeps its own game, so you can switch at any time.</p>
+    <h3>Play offline</h3>
+    <p id="install-tip">On iPhone, open this page in Safari, tap Share, then Add to Home Screen. Open it from the new icon once while online.</p>
+    <p id="offline-state">Saving the game for offline play...</p>
+    <button class="close main">Play</button>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
