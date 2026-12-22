@@ -56,3 +56,10 @@ test("word lists", () => {
   assert.ok(WORDS[6].answers.split(" ").includes("walked"));
   assert.ok(!WORDS[5].answers.includes("lmfao") && !WORDS[5].extra.includes("lmfao"));
 });
+
+test("swear words can be typed but are never the answer", () => {
+  for (const w of ["fucks", "bitch", "shitty", "asshole", "bastard"]) {
+    assert.ok(!WORDS[w.length].answers.split(" ").includes(w));
+    assert.ok(WORDS[w.length].extra.split(" ").includes(w));
+  }
+});

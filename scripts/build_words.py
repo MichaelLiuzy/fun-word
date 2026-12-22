@@ -32,6 +32,11 @@ wales broncos bruins dodgers orioles packers raiders reeves parsons hicks
 sears madras stiles
 nigger niggers faggot faggots gypsy retard retards tranny dykes chink chinks
 spics kikes coons honky squaw darky
+asshole bastard bitch bitches bitchy boner boobs bugger cocks crappy cunts
+dicks douche fucked fucker fuckers fucking fucks goddamn hooker hookers horny
+pissed pisses pissing porno prick pricks pussies pussy scumbag shits shitty
+sluts whore whores
+raped rapes raping rapist rapists
 """.split())
 
 
